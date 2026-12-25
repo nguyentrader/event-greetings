@@ -1,0 +1,41 @@
+/* =====================================================
+   ADDITIONAL OCCASION CARDS
+===================================================== */
+
+.lunar-card {
+  background: #f3e8e2;
+  color: #9a5e4e;
+}
+
+.midautumn-card {
+  background: #e9eaf2;
+  color: #626b91;
+}
+
+.custom-card {
+  background: #e9eee9;
+  color: #627b68;
+}
+
+.occasion-card {
+  display: flex;
+  text-decoration: none;
+}
+
+/* =====================================================
+   PUBLIC HEADER NAVIGATION
+===================================================== */
+
+.public-header nav button {
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  transition: color .2s;
+}
+
+.public-header nav button:hover {
+  color: #53654f;
+}

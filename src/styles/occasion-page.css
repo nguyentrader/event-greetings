@@ -1,0 +1,187 @@
+/* =====================================================
+   OCCASION DETAIL PAGE
+===================================================== */
+
+.occasion-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fbfaf7;
+  color: #30312e;
+}
+
+.occasion-page-header {
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(80, 80, 80, .1);
+}
+
+.occasion-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #53654f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.occasion-page-content {
+  width: min(760px, 90%);
+  margin: auto;
+  padding: 85px 20px 100px;
+  text-align: center;
+}
+
+.occasion-page-symbol {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .65);
+  color: #71816c;
+}
+
+.occasion-page-content .eyebrow {
+  margin-bottom: 18px;
+}
+
+.occasion-page-content h1 {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 6vw, 62px);
+  font-weight: 500;
+  letter-spacing: -1.5px;
+}
+
+.occasion-page-subtitle {
+  margin: 12px 0 0;
+  color: #92938a;
+  font-size: 13px;
+}
+
+.occasion-page-divider {
+  width: 48px;
+  height: 1px;
+  margin: 35px auto;
+  background: #c7c9bb;
+}
+
+.occasion-page-message {
+  max-width: 590px;
+  margin: 0 auto;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(21px, 3vw, 29px);
+  line-height: 1.65;
+  color: #596653;
+}
+
+.occasion-page-description {
+  max-width: 480px;
+  margin: 20px auto 0;
+  color: #85877e;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.occasion-page-note {
+  max-width: 520px;
+  margin: 24px auto 0;
+  padding: 14px 18px;
+  border: 1px solid rgba(100, 110, 90, .15);
+  border-radius: 8px;
+  color: #7c8175;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.occasion-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 38px;
+  color: #687b62;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.occasion-home-link:hover {
+  color: #3f573b;
+}
+
+.occasion-page-footer {
+  min-height: 75px;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(80, 80, 80, .1);
+  color: #888b80;
+  font-size: 11px;
+}
+
+.occasion-page-footer strong {
+  color: #53654f;
+}
+
+/* Occasion page color variations */
+
+.occasion-page.christmas-card {
+  background: #f0f3ed;
+}
+
+.occasion-page.christmas-card .occasion-page-symbol {
+  color: #58714d;
+}
+
+.occasion-page.newyear-card {
+  background: #f3f0e7;
+}
+
+.occasion-page.newyear-card .occasion-page-symbol {
+  color: #92794b;
+}
+
+.occasion-page.lunar-card {
+  background: #f5eeea;
+}
+
+.occasion-page.lunar-card .occasion-page-symbol {
+  color: #9a5e4e;
+}
+
+.occasion-page.valentine-card {
+  background: #f7eeee;
+}
+
+.occasion-page.valentine-card .occasion-page-symbol {
+  color: #b56e80;
+}
+
+.occasion-page.birthday-card {
+  background: #f1edf4;
+}
+
+.occasion-page.birthday-card .occasion-page-symbol {
+  color: #806b91;
+}
+
+.occasion-page.midautumn-card {
+  background: #eff0f5;
+}
+
+.occasion-page.midautumn-card .occasion-page-symbol {
+  color: #626b91;
+}
+
+.occasion-page.custom-card {
+  background: #eef2ed;
+}
+
+.occasion-page.custom-card .occasion-page-symbol {
+  color: #627b68;
+}

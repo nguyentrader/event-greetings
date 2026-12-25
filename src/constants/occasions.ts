@@ -1,0 +1,103 @@
+import {
+  Sun,
+  Sparkles,
+  Heart,
+  Gift,
+  Moon,
+  Cake,
+  Star,
+} from 'lucide-react'
+
+export const occasions = [
+  {
+    id: 'new-year',
+    name: 'New Year',
+    subtitle: 'Tết Dương lịch',
+    label: 'NEW BEGINNINGS',
+    description: 'Welcome new possibilities and share your finest wishes.',
+    symbol: '✺',
+    color: 'newyear-card',
+    date: 'January 1',
+    icon: Sun,
+    greeting:
+      'May the New Year bring you happiness, good health, and new opportunities.',
+  },
+  {
+    id: 'lunar-new-year',
+    name: 'Lunar New Year',
+    subtitle: 'Tết Âm lịch',
+    label: 'TRADITION & PROSPERITY',
+    description: 'Celebrate the new lunar year with warmth and prosperity.',
+    symbol: '春',
+    color: 'lunar-card',
+    date: 'Lunar calendar',
+    icon: Sparkles,
+    greeting:
+      'Wishing you and your family a prosperous, peaceful, and joyful Lunar New Year.',
+  },
+  {
+    id: 'valentine',
+    name: "Valentine's Day",
+    subtitle: 'Ngày lễ tình nhân',
+    label: 'LOVE & CONNECTION',
+    description: 'Celebrate love, affection, and meaningful connections.',
+    symbol: '♡',
+    color: 'valentine-card',
+    date: 'February 14',
+    icon: Heart,
+    greeting:
+      'May your day be filled with love, affection, and beautiful moments.',
+  },
+  {
+    id: 'birthday',
+    name: 'Birthday',
+    subtitle: 'Sinh nhật',
+    label: 'SPECIAL MOMENT',
+    description: 'Make every birthday memorable with a thoughtful greeting.',
+    symbol: '✧',
+    color: 'birthday-card',
+    date: 'Personal celebration',
+    icon: Cake,
+    greeting:
+      'May your special day be filled with happiness, laughter, and wonderful memories.',
+  },
+  {
+    id: 'mid-autumn',
+    name: 'Mid-Autumn Festival',
+    subtitle: 'Tết Trung thu',
+    label: 'FAMILY & TOGETHERNESS',
+    description: 'Share the joy of reunion under the full moon.',
+    symbol: '☾',
+    color: 'midautumn-card',
+    date: 'Lunar calendar',
+    icon: Moon,
+    greeting:
+      'Wishing you a joyful Mid-Autumn Festival filled with warmth, reunion, and happiness.',
+  },
+  {
+    id: 'christmas',
+    name: 'Christmas',
+    subtitle: 'Giáng sinh',
+    label: 'SEASON OF JOY',
+    description: 'Share the warmth, peace, and joy of the Christmas season.',
+    symbol: '✦',
+    color: 'christmas-card',
+    date: 'December 25',
+    icon: Star,
+    greeting:
+      'May this Christmas bring peace, happiness, and warmth to you and your loved ones.',
+  },
+  {
+    id: 'custom',
+    name: 'Custom Occasion',
+    subtitle: 'Sự kiện tùy chỉnh',
+    label: 'YOUR OWN OCCASION',
+    description: 'Create a special greeting for any meaningful occasion.',
+    symbol: '✧',
+    color: 'custom-card',
+    date: 'Admin configured',
+    icon: Gift,
+    greeting:
+      'A special occasion deserves a thoughtful message. Please check back for the published greeting.',
+  },
+]
