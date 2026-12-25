@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "event-greetings-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-24",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "event-greetings-db",
+      "database_id": "1f7e053c-9ed9-4286-b52c-4a1cb0c9fc82"
+    }
+  ]
+}
